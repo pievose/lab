@@ -85,14 +85,12 @@ extra_css:
 
 # Page tree
 nav:
-  - Cultivating the Unexpected: index.md
+  - Home: index.md
   - Experiments:
-      - documentation: experiments/documentation.md
-      - experiment №001: experiments/ex001.md
-      - experiment №002: experiments/ex002.md
-      - experiment №003: experiments/ex003.md
-      - experiment №004: experiments/ex004.md
-      - experiment №005: experiments/ex005.md
+      - Experiment 001: experiments/ex001.md
+      - Experiment 002: experiments/ex002.md
+  - Resources:
+      - Documentation: experiments/documentation.md
 
 
 
