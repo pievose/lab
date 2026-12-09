@@ -1,20 +1,20 @@
 # Project information
-site_name: elementai
+site_name: pievos lab
 site_description: e-textiles experiments documentation
 site_author: Ieva Marija Dautartaitė
-site_url: https://pievose.github.io/elementai/
+site_url: https://pievose.github.io/lab/
 
 # Copyright
-copyright: Copyright &copy; 2025 elementai
+copyright: Copyright &copy; 2025 pievos lab
 
 # Repository
 repo_name: pievose/elementai
-repo_url: https://pievose.github.io/elementai/
+repo_url: https://pievose.github.io/lab/
 
 # Configuration
 theme:
   name: material
-  logo: assets/5logo.png
+  logo: assets/pievos.png
   favicon: assets/favicon.ico
   font:
     text: Roboto
@@ -49,14 +49,14 @@ theme:
 
 # Extensions
 extra:
-  homepage: https://imdrift.github.io/element.ai/
+  homepage: https://pievose.github.io/lab/
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/imdrift/element.ai
+      link: https://pievose.github.io/lab/
     - icon: fontawesome/brands/linkedin
       link: https://www.linkedin.com/in/ieva-marija-dautartaite/
     - icon: fontawesome/brands/instagram
-      link: https://www.instagram.com/aelementai/ 
+      link: https://www.instagram.com/pievos.e/ 
 
 markdown_extensions:
 
