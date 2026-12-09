@@ -1,42 +1,135 @@
-/* Hide navigation tabs */
+
+/* ========================================
+   PIEVOS LAB — Custom Stylesheet
+   ======================================== */
+
+
+/* COLOUR PALETTE — LIGHT MODE */
+
+[data-md-color-scheme="default"] {
+    --md-typeset-a-color: #596B42;
+    --md-accent-fg-color: #A64935;
+}
+
+
+/* COLOUR PALETTE — DARK MODE */
+
+[data-md-color-scheme="slate"] {
+    --md-typeset-a-color: #A3B58A;
+    --md-accent-fg-color: #D6816C;
+}
+
+
+/* HEADER — SITE NAME TYPOGRAPHY */
+
+.md-header__title .md-header__topic:first-child {
+    font-weight: 400;
+    letter-spacing: 0.08em;
+    text-transform: lowercase;
+}
+
+/* HEADER — SITE NAME TYPOGRAPHY */
+
+.md-header__title .md-header__topic:first-child {
+    font-weight: 400;
+    font-size: 0.75rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+}
+
+/* HIDE NAVIGATION TABS */
+
 .md-tabs {
     display: none;
 }
 
-/* Header typography */
-.md-header__title .md-header__topic:first-child {
-    font-weight: 400;
-    letter-spacing: 0.06em;
-}
 
-/* Hide site name in the desktop sidebar */
+/* HIDE SITE NAME IN THE DESKTOP SIDEBAR */
+
 @media screen and (min-width: 76.25em) {
     .md-nav--primary > .md-nav__title {
         display: none;
     }
 }
 
-/* Light mode colours */
-[data-md-color-scheme="default"] {
-    --md-typeset-a-color: #596B42;
-    --md-accent-fg-color: #A64935;
+
+/* HIDE HOME FROM THE MAIN NAVIGATION */
+
+.md-nav--primary > .md-nav__list > .md-nav__item:first-child {
+    display: none;
 }
 
-/* Dark mode colours */
-[data-md-color-scheme="slate"] {
-    --md-typeset-a-color: #A3B58A;
-    --md-accent-fg-color: #D6816C;
+
+/* SIDEBAR — NAVIGATION COLOURS */
+
+.md-nav--primary .md-nav__link,
+.md-nav--primary .md-nav__item--section > .md-nav__link {
+    color: var(--md-typeset-a-color);
 }
 
-/* Active navigation link */
-.md-nav__link--active {
+
+/* SIDEBAR — SECTION TITLES */
+
+.md-nav--primary .md-nav__item--section > .md-nav__link {
+    color: var(--md-typeset-a-color);
+}
+
+
+/* SIDEBAR — ACTIVE NAVIGATION LINKS */
+
+.md-nav--primary .md-nav__link--active,
+.md-nav--primary .md-nav__item--active > .md-nav__link {
     color: var(--md-accent-fg-color);
 }
 
-/* Link hover and active state */
+
+/* SIDEBAR — HOVER AND FOCUS */
+
+.md-nav--primary .md-nav__link:hover,
+.md-nav--primary .md-nav__link:focus {
+    color: var(--md-accent-fg-color);
+}
+
+
+/* CONTENT — HEADINGS */
+
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3,
+.md-typeset h4,
+.md-typeset h5,
+.md-typeset h6 {
+    color: var(--md-typeset-a-color);
+}
+
+
+/* CONTENT — LINKS */
+
+.md-typeset a {
+    color: var(--md-typeset-a-color);
+}
+
+
+/* CONTENT — LINK HOVER, FOCUS AND ACTIVE STATE */
+
 .md-typeset a:hover,
 .md-typeset a:focus,
-.md-typeset a:active,
-.md-nav__link:hover {
+.md-typeset a:active {
+    color: var(--md-accent-fg-color);
+}
+
+
+/* TABLE OF CONTENTS — LINKS */
+
+.md-nav--secondary .md-nav__link {
+    color: var(--md-typeset-a-color);
+}
+
+
+/* TABLE OF CONTENTS — ACTIVE AND HOVER STATES */
+
+.md-nav--secondary .md-nav__link--active,
+.md-nav--secondary .md-nav__link:hover,
+.md-nav--secondary .md-nav__link:focus {
     color: var(--md-accent-fg-color);
 }
