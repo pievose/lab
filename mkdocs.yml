@@ -14,7 +14,7 @@ repo_url: https://pievose.github.io/lab/
 # Configuration
 theme:
   name: material
-  logo: assets/pievos.png
+  logo: assets/pievose.png
   favicon: assets/favicon.ico
   font:
     text: Roboto
