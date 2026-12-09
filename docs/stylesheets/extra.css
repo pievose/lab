@@ -7,16 +7,16 @@
 /* COLOUR PALETTE — LIGHT MODE */
 
 [data-md-color-scheme="default"] {
-    --md-typeset-a-color: #596B42;
-    --md-accent-fg-color: #A64935;
+    --md-typeset-a-color: #596B42 !important;
+    --md-accent-fg-color: #A64935 !important;
 }
 
 
 /* COLOUR PALETTE — DARK MODE */
 
 [data-md-color-scheme="slate"] {
-    --md-typeset-a-color: #A3B58A;
-    --md-accent-fg-color: #D6816C;
+    --md-typeset-a-color: #A3B58A !important;
+    --md-accent-fg-color: #D6816C !important;
 }
 
 
@@ -24,18 +24,11 @@
 
 .md-header__title .md-header__topic:first-child {
     font-weight: 400;
-    letter-spacing: 0.08em;
-    text-transform: lowercase;
-}
-
-/* HEADER — SITE NAME TYPOGRAPHY */
-
-.md-header__title .md-header__topic:first-child {
-    font-weight: 400;
-    font-size: 0.75rem;
-    letter-spacing: 0.15em;
+    font-size: 0.6rem;
+    letter-spacing: 0.18em;
     text-transform: uppercase;
 }
+
 
 /* HIDE NAVIGATION TABS */
 
@@ -63,13 +56,6 @@
 /* SIDEBAR — NAVIGATION COLOURS */
 
 .md-nav--primary .md-nav__link,
-.md-nav--primary .md-nav__item--section > .md-nav__link {
-    color: var(--md-typeset-a-color);
-}
-
-
-/* SIDEBAR — SECTION TITLES */
-
 .md-nav--primary .md-nav__item--section > .md-nav__link {
     color: var(--md-typeset-a-color);
 }
@@ -116,6 +102,21 @@
 .md-typeset a:focus,
 .md-typeset a:active {
     color: var(--md-accent-fg-color);
+}
+
+
+/* CONTENT — LIST MARKERS */
+
+.md-typeset ul li::marker,
+.md-typeset ol li::marker {
+    color: var(--md-typeset-a-color);
+}
+
+
+/* TABLE OF CONTENTS — TITLE */
+
+.md-nav--secondary > .md-nav__title {
+    color: var(--md-typeset-a-color);
 }
 
 
