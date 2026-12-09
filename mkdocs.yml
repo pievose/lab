@@ -5,10 +5,10 @@ site_author: Ieva Marija Dautartaitė
 site_url: https://pievose.github.io/lab/
 
 # Copyright
-copyright: Copyright &copy; 2025 pievos lab
+copyright: Copyright &copy; 2025 PIEVOS LAB
 
 # Repository
-repo_name: pievose/elementai
+repo_name: pievose/lab
 repo_url: https://pievose.github.io/lab/
 
 # Configuration
@@ -85,7 +85,7 @@ extra_css:
 
 # Page tree
 nav:
-  - Welcome to the heaven of failures!: index.md
+  - Cultivating the Unexpected: index.md
   - Experiments:
       - documentation: experiments/documentation.md
       - experiment №001: experiments/ex001.md
