@@ -1,13 +1,12 @@
+/* Hide navigation tabs */
 .md-tabs {
-  display: none;
+    display: none;
 }
 
-/* PIEVOS LAB header typography */
+/* Header typography */
 .md-header__title .md-header__topic:first-child {
     font-weight: 400;
-    letter-spacing: 0.12em;
-    font-size: 0.9rem;
-    text-transform: lowercase;
+    letter-spacing: 0.06em;
 }
 
 /* Hide site name in the desktop sidebar */
@@ -15,4 +14,29 @@
     .md-nav--primary > .md-nav__title {
         display: none;
     }
+}
+
+/* Light mode colours */
+[data-md-color-scheme="default"] {
+    --md-typeset-a-color: #596B42;
+    --md-accent-fg-color: #A64935;
+}
+
+/* Dark mode colours */
+[data-md-color-scheme="slate"] {
+    --md-typeset-a-color: #A3B58A;
+    --md-accent-fg-color: #D6816C;
+}
+
+/* Active navigation link */
+.md-nav__link--active {
+    color: var(--md-accent-fg-color);
+}
+
+/* Link hover and active state */
+.md-typeset a:hover,
+.md-typeset a:focus,
+.md-typeset a:active,
+.md-nav__link:hover {
+    color: var(--md-accent-fg-color);
 }
