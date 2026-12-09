@@ -1,3 +1,7 @@
+![PIEVOS LAB](assets/logo-horizontal.svg#only-light){ width="400" }
+
+![PIEVOS LAB](assets/logo-horizontal-white.svg#only-dark){ width="400" }
+
 # Cultivating the Unexpected
 
 PIEVOS LAB is an open space for curiosity, material exploration and creative experimentation. A place to document *experi*ments and *experi*ences, embrace failures and cultivate the unexpected.
