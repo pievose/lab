@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="1000"><metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/"><rdf:Description><dc:creator>RealFaviconGenerator</dc:creator><dc:source>https://realfavicongenerator.net</dc:source></rdf:Description></rdf:RDF></metadata><style>
+    #light-icon {
+      display: inline;
+    }
+    #dark-icon {
+      display: none;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      #light-icon {
+        display: none;
+      }
+      #dark-icon {
+        display: inline;
+      }
+    }
+  </style><g id="light-icon"><svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="1000"><g><g transform="matrix(1.953125,0,0,1.953125,0,0)"><svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;"><rect id="Artboard1" x="0" y="0" width="512" height="512" style="fill:none;"></rect><g id="Artboard11" affinity:id="Artboard1">
+        <g transform="matrix(1.975641,0,0,1.975641,-1863.371805,-2392.336465)">
+            <g transform="matrix(1.019232,0,0,1.019232,-2199.65992,741.841267)">
+                <circle cx="3296.246" cy="521.998" r="16.223"></circle>
+            </g>
+            <g transform="matrix(1,0,0,1,399.667076,362.45369)">
+                <path d="M719.727,885.854L711.508,973.744C710.727,984.031 710.336,992.95 710.336,1000.502C710.336,1018.601 712.103,1030.045 716.684,1033.608C732.369,1045.808 752.141,1015.245 752.141,950.808L769.172,950.808C769.172,1044.246 748.45,1070.229 717.954,1070.229C706.495,1070.229 697.283,1066.713 690.317,1059.682C683.351,1052.651 679.868,1042.234 679.868,1028.432C679.868,1019.317 681.235,1000.047 683.969,970.619L689.243,914.369L647.836,914.369C645.102,961.765 641.814,996.401 637.973,1018.276C634.132,1040.151 629.9,1054.278 625.278,1060.659C620.655,1067.039 614.373,1070.229 606.43,1070.229C600.441,1070.229 595.395,1068.471 591.293,1064.955C587.192,1061.44 585.141,1056.817 585.141,1051.088C585.141,1045.619 588.657,1038.132 595.688,1028.627C605.974,1014.825 613.657,1000.47 618.735,985.561C623.813,970.652 627.654,946.922 630.258,914.369L616.977,914.369C606.3,914.369 598.129,916.746 592.465,921.498C586.801,926.251 581.43,933.054 576.352,941.909L569.321,941.909C573.097,927.976 577.98,916.518 583.969,907.534C589.959,898.549 596.111,892.69 602.426,889.955C608.741,887.221 619.972,885.854 636.118,885.854L719.727,885.854Z" style="fill-rule:nonzero;"></path>
+            </g>
+        </g>
+    </g></svg></g></g></svg></g><g id="dark-icon"><svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="1000"><g><g transform="matrix(1.953125,0,0,1.953125,0,0)"><svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;"><rect id="Artboard1" x="0" y="0" width="512" height="512" style="fill:none;"></rect><g id="Artboard11" affinity:id="Artboard1">
+        <g transform="matrix(1.975641,0,0,1.975641,-1863.371805,-2392.336465)">
+            <g transform="matrix(1.019232,0,0,1.019232,-2199.65992,741.841267)">
+                <circle cx="3296.246" cy="521.998" r="16.223" style="fill:white;"></circle>
+            </g>
+            <g transform="matrix(1,0,0,1,399.667076,362.45369)">
+                <path d="M719.727,885.854L711.508,973.744C710.727,984.031 710.336,992.95 710.336,1000.502C710.336,1018.601 712.103,1030.045 716.684,1033.608C732.369,1045.808 752.141,1015.245 752.141,950.808L769.172,950.808C769.172,1044.246 748.45,1070.229 717.954,1070.229C706.495,1070.229 697.283,1066.713 690.317,1059.682C683.351,1052.651 679.868,1042.234 679.868,1028.432C679.868,1019.317 681.235,1000.047 683.969,970.619L689.243,914.369L647.836,914.369C645.102,961.765 641.814,996.401 637.973,1018.276C634.132,1040.151 629.9,1054.278 625.278,1060.659C620.655,1067.039 614.373,1070.229 606.43,1070.229C600.441,1070.229 595.395,1068.471 591.293,1064.955C587.192,1061.44 585.141,1056.817 585.141,1051.088C585.141,1045.619 588.657,1038.132 595.688,1028.627C605.974,1014.825 613.657,1000.47 618.735,985.561C623.813,970.652 627.654,946.922 630.258,914.369L616.977,914.369C606.3,914.369 598.129,916.746 592.465,921.498C586.801,926.251 581.43,933.054 576.352,941.909L569.321,941.909C573.097,927.976 577.98,916.518 583.969,907.534C589.959,898.549 596.111,892.69 602.426,889.955C608.741,887.221 619.972,885.854 636.118,885.854L719.727,885.854Z" style="fill:white;fill-rule:nonzero;"></path>
+            </g>
+        </g>
+    </g></svg></g></g></svg></g></svg>
