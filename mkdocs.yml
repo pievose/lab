@@ -1,15 +1,15 @@
 # Project information
-site_name: element.ai
+site_name: elementai
 site_description: e-textiles experiments documentation
 site_author: Ieva Marija Dautartaitė
-site_url: https://imdrift.github.io/element.ai/
+site_url: https://pievose.github.io/elementai/
 
 # Copyright
-copyright: Copyright &copy; 2025 element.ai
+copyright: Copyright &copy; 2025 elementai
 
 # Repository
-repo_name: imdrift/element.ai
-repo_url: https://github.com/imdrift/element.ai
+repo_name: pievose/elementai
+repo_url: https://pievose.github.io/elementai/
 
 # Configuration
 theme:
