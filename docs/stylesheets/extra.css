@@ -2,7 +2,10 @@
   display: none;
 }
 
+/* PIEVOS LAB header typography */
 .md-header__title .md-header__topic:first-child {
     font-weight: 400;
-    letter-spacing: 0.06em;
+    letter-spacing: 0.08em;
+    font-size: 0.9rem;
+    text-transform: lowercase;
 }
